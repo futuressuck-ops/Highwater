@@ -1,0 +1,22 @@
+# Godot cache and imports
+.godot/
+*.translation
+
+# Local export output and binaries
+exports/
+*.apk
+*.aab
+*.zip
+*.exe
+*.pck
+*.x86_64
+*.app
+*.dmg
+
+# Local screenshot dumps (committed shots live in docs/screenshots/)
+shots/
+*.log
+
+# OS / editor
+.DS_Store
+*~
